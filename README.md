@@ -1,16 +1,33 @@
-## Hi there 👋
+# 👋 Hi, I'm Aswin Vijay
 
-<!--
-**aswinvijay1372/aswinvijay1372** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Cybersecurity Enthusiast | CEH Certified | Aspiring SOC Analyst
 
-Here are some ideas to get you started:
+### 🔐 About Me
+- 🎓 CEH Certified
+- 💼 IT Support Engineer
+- 🛡️ Interested in SOC, Blue Team & Incident Response
+- 🌍 Looking for Cybersecurity opportunities in Germany & GCC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- Splunk
+- Wireshark
+- Nmap
+- Burp Suite
+- Kali Linux
+- Linux
+- Windows
+- Active Directory
+- Python
+- Networking
+
+## 📂 Featured Projects
+- GhostOS
+- CEH Labs
+- Splunk SOC Labs
+- Wireshark Analysis
+- Nmap Labs
+- Incident Response
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/aswin-vijay-594a67356
+- Email: aswinvijay0903@gmail.com
